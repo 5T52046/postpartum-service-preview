@@ -9,7 +9,7 @@
 </head>
 <body>
 <main class="artboard" style="--artboard-height:1817px" aria-label="产康服务 · 恢复历程">
-<div class="bg-white relative size-full" data-node-id="53:769" data-name="产康服务-恢复历程"><span class="history-anchor" id="history"></span>
+<div class="bg-white relative size-full" data-service-view="plan" data-node-id="53:769" data-name="产康服务-恢复历程">
 <div class="absolute bg-white bottom-[281px] h-[861px] left-0 w-[375px]" data-node-id="53:770">
 </div>
 <div class="-translate-x-1/2 absolute content-stretch flex flex-col gap-[12px] items-center left-1/2 top-[102px] w-[375px]" data-node-id="53:771">
@@ -39,9 +39,13 @@
 </div>
 </div>
 </div>
-<div class="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0" data-node-id="70:6137">
+<div class="recovery-progress grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0" data-node-id="70:6137" role="progressbar" aria-label="疗程进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45" aria-valuetext="45%，完成 8/20 次">
 <div class="col-1 h-[100.008px] ml-0 mt-0 relative row-1 w-[100px]" data-node-id="70:6138" data-name="编组 26">
-<img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/c642cbb9b87480fb.svg"/>
+<svg class="absolute block inset-0 size-full" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+  <circle cx="50" cy="50" r="47.8" stroke="#f7f8fa" stroke-width="4.4"/>
+  <circle class="recovery-progress-arc" cx="50" cy="50" r="47.8" stroke="#1e2046" stroke-width="4.4"
+    pathLength="100" stroke-dasharray="45 100" transform="rotate(-90 50 50)"/>
+</svg>
 </div>
 <div class="[word-break:break-word] col-1 content-stretch flex gap-px items-end justify-end ml-[31px] mt-[25.45px] not-italic relative row-1 text-center whitespace-nowrap" data-node-id="70:6148">
 <p class="font-[&#x27;DIN_Alternate:Bold&#x27;] leading-[28px] relative shrink-0 text-[28px] text-[color:var(--brand\/primary,#1e2046)]" data-node-id="70:6149">45</p>
@@ -55,7 +59,7 @@
 <div class="bg-[#f7f8fa] col-1 content-stretch flex h-[396px] items-start mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-size-[343px_396px] ml-0 mt-0 pb-[25px] pt-[16px] px-[20px] relative row-1 w-[343px]" data-node-id="70:6155" style="mask-image:url(data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjM0MyIgaGVpZ2h0PSIzOTYiIHZpZXdCb3g9IjAgMCAzNDMgMzk2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCBpZD0iUmVjdGFuZ2xlIDIiIHdpZHRoPSIzNDMiIGhlaWdodD0iMzk2IiBmaWxsPSIjRjdGOEZBIi8+Cjwvc3ZnPgo=)">
 <div class="content-stretch flex flex-col gap-[24px] items-center justify-center relative shrink-0 w-[303px]" data-node-id="70:6156">
 <div class="metric-rail" data-node-id="70:6157" role="region" aria-label="身体恢复数据，可左右滑动" tabindex="0">
-<div class="metric-card bg-[#f7f8fa] grid grid-cols-[__119px_119px] grid-rows-[_60px] h-[114px] py-[20px] relative shrink-0 w-[238px]" data-node-id="70:6158">
+<a href="waist.html?metric=weight" aria-label="查看体重数据详情" draggable="false" class="metric-card bg-[#f7f8fa] grid grid-cols-[__119px_119px] grid-rows-[_60px] h-[114px] py-[20px] relative shrink-0 w-[238px]" data-node-id="70:6158" data-interaction-hint="滑动进行切换">
 <div class="col-1 gap-y-[10px] grid grid-cols-[_119px] grid-rows-[___15px_25px_20px] justify-self-stretch relative row-1 self-center shrink-0" data-node-id="70:6159" data-name="Text">
 <div class="col-1 content-stretch flex flex-col items-start justify-self-stretch relative row-1 self-stretch shrink-0" data-node-id="70:6160" data-name="Text">
 <p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[15px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/secondary,#333)] text-left whitespace-nowrap" data-node-id="70:6161">体重</p>
@@ -92,7 +96,7 @@
 </div>
 </div>
 </div>
-</div>
+</a>
 <div class="flex h-[84px] items-center justify-center relative shrink-0 w-0" data-node-id="70:6187">
 <div class="flex-none rotate-90">
 <div class="h-0 relative w-[84px]">
@@ -102,7 +106,7 @@
 </div>
 </div>
 </div>
-<a href="waist.html" aria-label="查看腰围数据详情" draggable="false" class="metric-card bg-[#f7f8fa] grid grid-cols-[__119px_119px] grid-rows-[_60px] h-[114px] py-[20px] relative shrink-0 w-[238px]" data-node-id="70:6188">
+<a href="waist.html" aria-label="查看腰围数据详情" draggable="false" class="metric-card bg-[#f7f8fa] grid grid-cols-[__119px_119px] grid-rows-[_60px] h-[114px] py-[20px] relative shrink-0 w-[238px]" data-node-id="70:6188" data-interaction-hint="滑动进行切换">
 <div class="col-1 gap-y-[10px] grid grid-cols-[_119px] grid-rows-[___15px_25px_20px] justify-self-stretch relative row-1 self-center shrink-0" data-node-id="70:6189" data-name="Text">
 <div class="col-1 content-stretch flex flex-col items-start justify-self-stretch relative row-1 self-stretch shrink-0" data-node-id="70:6190" data-name="Text">
 <p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[15px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/secondary,#333)] text-left whitespace-nowrap" data-node-id="70:6191">腰围</p>
@@ -147,20 +151,20 @@
 </div>
 </div>
 </div>
-<div class="metric-card bg-[#f7f8fa] grid grid-cols-[__119px_119px] grid-rows-[_60px] h-[114px] py-[20px] relative shrink-0 w-[238px]" data-node-id="70:6217">
+<a href="waist.html?metric=hip" aria-label="查看臀围数据详情" draggable="false" class="metric-card bg-[#f7f8fa] grid grid-cols-[__119px_119px] grid-rows-[_60px] h-[114px] py-[20px] relative shrink-0 w-[238px]" data-node-id="70:6217" data-interaction-hint="滑动进行切换">
 <div class="col-1 gap-y-[10px] grid grid-cols-[_119px] grid-rows-[___15px_25px_20px] justify-self-stretch relative row-1 self-center shrink-0" data-node-id="70:6218" data-name="Text">
 <div class="col-1 content-stretch flex flex-col items-start justify-self-stretch relative row-1 self-stretch shrink-0" data-node-id="70:6219" data-name="Text">
 <p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[15px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/secondary,#333)] text-left whitespace-nowrap" data-node-id="70:6220">臀围</p>
 </div>
 <div class="col-1 justify-self-stretch relative row-2 self-stretch shrink-0" data-node-id="70:6221" data-name="Text">
 <div class="[word-break:break-word] absolute content-stretch flex gap-[5px] items-end left-0 not-italic text-left top-[-1px] whitespace-nowrap" data-node-id="70:6222">
-<p class="font-[&#x27;DIN_Alternate:Bold&#x27;] leading-[25px] relative shrink-0 text-[20px] text-[color:var(--brand\/accent,#1e2046)]" data-node-id="70:6223">59.6</p>
-<p class="font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] relative shrink-0 text-[11px] text-[color:var(--text\/secondary,#333)]" data-node-id="70:6224">kg</p>
+<p class="font-[&#x27;DIN_Alternate:Bold&#x27;] leading-[25px] relative shrink-0 text-[20px] text-[color:var(--brand\/accent,#1e2046)]" data-node-id="70:6223">91.6</p>
+<p class="font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] relative shrink-0 text-[11px] text-[color:var(--text\/secondary,#333)]" data-node-id="70:6224">cm</p>
 </div>
 </div>
 <div class="col-1 gap-x-[2px] gap-y-[10px] grid grid-cols-[_119px] grid-rows-[__15px_3px] justify-self-stretch relative row-3 self-start shrink-0" data-node-id="70:6225" data-name="Text">
 <div class="col-1 content-stretch flex flex-col items-start justify-self-stretch relative row-1 self-stretch shrink-0" data-node-id="70:6226" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[15px] not-italic relative shrink-0 text-[11px] text-[color:var(--text\/muted,#999)] text-left whitespace-nowrap" data-node-id="70:6227">目标 ≤56cm · 30%</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[15px] not-italic relative shrink-0 text-[11px] text-[color:var(--text\/muted,#999)] text-left whitespace-nowrap" data-node-id="70:6227">目标 ≤88cm · 30%</p>
 </div>
 <div class="bg-[var(--border\/subtle,#e5e7ed)] col-1 content-stretch flex flex-col h-[3px] items-start justify-self-start overflow-clip relative row-2 self-start shrink-0 w-[98px]" data-node-id="70:6228" data-name="Text">
 <div class="metric-progress bg-[var(--state\/danger,#1e2046)] h-[3px] relative shrink-0 w-[31.359px]" data-node-id="70:6229" data-name="Italic Text">
@@ -174,7 +178,7 @@
 </div>
 <div class="metric-comparison bg-white col-1 gap-y-[6px] grid-cols-[_40.77px] grid-rows-[__12px_13px] inline-grid justify-self-end min-w-[44px] px-[11px] py-[6px] relative row-1 self-start shrink-0" data-node-id="70:6240" data-name="Text">
 <div class="col-1 content-stretch flex flex-col items-start justify-self-center relative row-1 self-stretch shrink-0 w-[40.766px]" data-node-id="70:6241" data-name="Bold Text">
-<p class="[word-break:break-word] font-[&#x27;Inter:Semi_Bold&#x27;] font-semibold leading-[0] not-italic relative shrink-0 text-[0px] text-[color:var(--brand\/accent,#1e2046)] text-left whitespace-nowrap" data-node-id="70:6242"><span class="font-[&#x27;DIN_Alternate:Bold&#x27;] leading-[12px] text-[12px]">−2.4 </span><span class="font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] text-[11px] text-[color:var(--text\/secondary,#333)]">cm</span>
+<p class="[word-break:break-word] font-[&#x27;Inter:Semi_Bold&#x27;] font-semibold leading-[0] not-italic relative shrink-0 text-[0px] text-[color:var(--brand\/accent,#1e2046)] text-left whitespace-nowrap" data-node-id="70:6242"><span class="font-[&#x27;DIN_Alternate:Bold&#x27;] leading-[12px] text-[12px]">−1.4 </span><span class="font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] text-[11px] text-[color:var(--text\/secondary,#333)]">cm</span>
 </p>
 </div>
 <div class="col-1 content-stretch flex flex-col items-start justify-self-center relative row-2 self-stretch shrink-0 w-[33px]" data-node-id="70:6243" data-name="Small">
@@ -182,7 +186,7 @@
 </div>
 </div>
 </div>
-</div>
+</a>
 </div>
 <div class="h-0 relative shrink-0 w-[303px]" data-node-id="70:6245">
 <div class="absolute inset-[-1px_0_0_0]">
@@ -232,7 +236,7 @@
 </div>
 </div><section class="design-tab">
 <div class="content-stretch flex flex-col gap-[30px] items-start relative shrink-0 w-[375px]" data-node-id="68:4043">
-<div class="bg-white content-stretch flex flex-col items-start pt-[14px] shrink-0 sticky top-0 w-full" data-node-id="68:3608">
+<div class="service-tab-nav bg-white content-stretch flex flex-col items-start pt-[14px] shrink-0 sticky top-0 w-full" data-node-id="68:3608">
 <div class="h-[58px] relative shrink-0 w-[375px]" data-node-id="68:3609">
 <div class="absolute bg-white inset-0" data-node-id="68:3610" data-name="矩形">
 </div>
@@ -243,8 +247,8 @@
 </div>
 <div class="absolute bg-black inset-[98.28%_67.73%_0_25.33%]" data-node-id="68:3612" data-name="矩形">
 </div>
-<a href="plan.html" class="[word-break:break-word] absolute font-[&#x27;PingFang_SC:Bold&#x27;] inset-[37.93%_63.73%_27.59%_21.33%] leading-[normal] not-italic text-[14px] text-black text-center whitespace-nowrap" data-node-id="68:3613">产康方案</a>
-<a href="recovery.html#history" class="[word-break:break-word] absolute block cursor-pointer font-[&#x27;PingFang_SC:Medium&#x27;] inset-[37.93%_21.33%_27.59%_63.73%] leading-[normal] not-italic text-[#999] text-[14px] text-center whitespace-nowrap" data-node-id="68:3614">恢复历程</a>
+<a href="plan.html" aria-current="page" class="[word-break:break-word] absolute font-[&#x27;PingFang_SC:Medium&#x27;] inset-[37.93%_63.73%_27.59%_21.33%] leading-[normal] not-italic text-[14px] text-black text-center whitespace-nowrap" data-service-tab="plan" data-node-id="68:3613" data-interaction-hint="切换到产康方案">产康方案</a>
+<a href="recovery.html#history" class="[word-break:break-word] absolute block cursor-pointer font-[&#x27;PingFang_SC:Regular&#x27;] inset-[37.93%_21.33%_27.59%_63.73%] leading-[normal] not-italic text-[#999] text-[14px] text-center whitespace-nowrap" data-service-tab="history" data-node-id="68:3614" data-interaction-hint="切换到恢复历程">恢复历程</a>
 </div>
 </div>
 <div class="content-stretch flex flex-col items-start relative shrink-0 w-[375px]" id="node-68_2746">
@@ -252,7 +256,7 @@
 <div class="content-stretch flex flex-col gap-[10px] items-start relative shrink-0 w-full" data-node-id="68:2585" data-name="Section">
 <div class="content-stretch flex gap-[8px] items-center relative shrink-0 w-full" data-node-id="68:2586" data-name="Container">
 <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="68:2587" data-name="Bold Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Bold&#x27;] leading-[22px] not-italic relative shrink-0 text-[16px] text-[color:var(--brand\/accent,#1e2046)] whitespace-nowrap" data-node-id="68:2588">愈舒</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[22px] not-italic relative shrink-0 text-[16px] text-[color:var(--brand\/accent,#1e2046)] whitespace-nowrap" data-node-id="68:2588">愈舒</p>
 </div>
 <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="68:2589" data-name="Text">
 <p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] not-italic relative shrink-0 text-[11px] text-[color:var(--text\/muted,#999)] tracking-[0.66px] whitespace-nowrap" data-node-id="68:2590">BALANCE</p>
@@ -311,7 +315,7 @@
 <div class="content-stretch flex flex-col gap-[10px] items-start pt-[22px] relative shrink-0 w-[343px]" data-node-id="68:2617" data-name="Section">
 <div class="content-stretch flex gap-[8px] items-center relative shrink-0 w-full" data-node-id="68:2618" data-name="Container">
 <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="68:2619" data-name="Bold Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Bold&#x27;] leading-[22px] not-italic relative shrink-0 text-[16px] text-[color:var(--brand\/accent,#1e2046)] whitespace-nowrap" data-node-id="68:2620">焕活</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[22px] not-italic relative shrink-0 text-[16px] text-[color:var(--brand\/accent,#1e2046)] whitespace-nowrap" data-node-id="68:2620">焕活</p>
 </div>
 <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="68:2621" data-name="Text">
 <p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] not-italic relative shrink-0 text-[11px] text-[color:var(--text\/muted,#999)] tracking-[0.66px] whitespace-nowrap" data-node-id="68:2622">CARVE</p>
@@ -415,7 +419,7 @@
 <div class="content-stretch flex flex-col gap-[10px] items-start pt-[22px] relative shrink-0 w-[343px]" data-node-id="68:2673" data-name="Section">
 <div class="content-stretch flex gap-[8px] items-center relative shrink-0 w-full" data-node-id="68:2674" data-name="Container">
 <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="68:2675" data-name="Bold Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Bold&#x27;] leading-[22px] not-italic relative shrink-0 text-[16px] text-[color:var(--brand\/accent,#1e2046)] whitespace-nowrap" data-node-id="68:2676">美塑</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[22px] not-italic relative shrink-0 text-[16px] text-[color:var(--brand\/accent,#1e2046)] whitespace-nowrap" data-node-id="68:2676">美塑</p>
 </div>
 <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="68:2677" data-name="Text">
 <p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] not-italic relative shrink-0 text-[11px] text-[color:var(--text\/muted,#999)] tracking-[0.66px] whitespace-nowrap" data-node-id="68:2678">SHAPE</p>
@@ -489,7 +493,7 @@
 <div class="content-stretch flex flex-col gap-[10px] items-start py-[22px] relative shrink-0 w-[343px]" data-node-id="68:2713" data-name="Section">
 <div class="content-stretch flex gap-[8px] items-center relative shrink-0 w-full" data-node-id="68:2714" data-name="Container">
 <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="68:2715" data-name="Bold Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Bold&#x27;] leading-[22px] not-italic relative shrink-0 text-[16px] text-[color:var(--brand\/accent,#1e2046)] whitespace-nowrap" data-node-id="68:2716">秘境调节</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[22px] not-italic relative shrink-0 text-[16px] text-[color:var(--brand\/accent,#1e2046)] whitespace-nowrap" data-node-id="68:2716">秘境调节</p>
 </div>
 <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="68:2717" data-name="Text">
 <p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] not-italic relative shrink-0 text-[11px] text-[color:var(--text\/muted,#999)] tracking-[0.66px] whitespace-nowrap" data-node-id="68:2718">修元</p>
@@ -549,7 +553,7 @@
 </div>
 </div></section><section class="history-tab">
 <div class="content-stretch flex flex-col gap-[30px] items-start relative shrink-0 w-[375px]" data-node-id="68:4043">
-<div class="bg-white content-stretch flex flex-col items-start pt-[14px] shrink-0 sticky top-0 w-full" data-node-id="68:3608">
+<div class="service-tab-nav bg-white content-stretch flex flex-col items-start pt-[14px] shrink-0 sticky top-0 w-full" data-node-id="68:3608">
 <div class="h-[58px] relative shrink-0 w-[375px]" data-node-id="68:3609">
 <div class="absolute bg-white inset-0" data-node-id="68:3610" data-name="矩形">
 </div>
@@ -560,27 +564,27 @@
 </div>
 <div class="absolute bg-black inset-[98.28%_25.33%_0_67.73%]" data-node-id="68:3612" data-name="矩形">
 </div>
-<a href="plan.html" class="[word-break:break-word] absolute font-[&#x27;PingFang_SC:Medium&#x27;] inset-[37.93%_63.73%_27.59%_21.33%] leading-[normal] not-italic text-[14px] text-[#999] text-center whitespace-nowrap" data-node-id="68:3613">产康方案</a>
-<a href="recovery.html" aria-current="page" class="[word-break:break-word] absolute block cursor-pointer font-[&#x27;PingFang_SC:Medium&#x27;] inset-[37.93%_21.33%_27.59%_63.73%] leading-[normal] not-italic text-black text-[14px] text-center whitespace-nowrap" data-node-id="68:3614">恢复历程</a>
+<a href="plan.html" class="[word-break:break-word] absolute font-[&#x27;PingFang_SC:Regular&#x27;] inset-[37.93%_63.73%_27.59%_21.33%] leading-[normal] not-italic text-[14px] text-[#999] text-center whitespace-nowrap" data-service-tab="plan" data-node-id="68:4051" data-interaction-hint="切换到产康方案">产康方案</a>
+<a href="recovery.html#history" aria-current="page" class="[word-break:break-word] absolute block cursor-pointer font-[&#x27;PingFang_SC:Medium&#x27;] inset-[37.93%_21.33%_27.59%_63.73%] leading-[normal] not-italic text-black text-[14px] text-center whitespace-nowrap" data-service-tab="history" data-node-id="68:4052" data-interaction-hint="切换到恢复历程">恢复历程</a>
 </div>
 </div>
 <div class="content-stretch flex flex-col items-start relative shrink-0 w-[375px]" id="node-68_2748">
 <div class="content-stretch flex flex-col gap-[14px] items-center px-[16px] relative shrink-0 w-full" data-node-id="68:2910" data-name="Section - 服务记录">
 <div class="content-stretch flex gap-[5px] h-[29px] items-start justify-center overflow-clip relative shrink-0 w-full" data-node-id="68:2911" data-name="恢复历程分类">
 <div class="bg-[var(--state\/danger,#1e2046)] border border-[#1e2046] border-solid content-stretch flex flex-col h-[29px] items-center justify-center px-[11px] relative shrink-0" data-node-id="68:2912" data-name="Button">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--bg\/surface,white)] text-center whitespace-nowrap" data-node-id="68:2913">全部 9</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--bg\/surface,white)] text-center whitespace-nowrap" data-node-id="68:2913">全部 9</p>
 </div>
 <div class="bg-[var(--bg\/surface,white)] border border-[#e5e7ed] border-solid content-stretch flex flex-col h-[29px] items-center justify-center px-[11px] relative shrink-0" data-node-id="68:2914" data-name="Button">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/secondary,#333)] text-center whitespace-nowrap" data-node-id="68:2915">愈舒 2</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/secondary,#333)] text-center whitespace-nowrap" data-node-id="68:2915">愈舒 2</p>
 </div>
 <div class="bg-[var(--bg\/surface,white)] border border-[#e5e7ed] border-solid content-stretch flex flex-col h-[29px] items-center justify-center px-[11px] relative shrink-0" data-node-id="68:2916" data-name="Button">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/secondary,#333)] text-center whitespace-nowrap" data-node-id="68:2917">焕活 3</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/secondary,#333)] text-center whitespace-nowrap" data-node-id="68:2917">焕活 3</p>
 </div>
 <div class="bg-[var(--bg\/surface,white)] border border-[#e5e7ed] border-solid content-stretch flex flex-col h-[29px] items-center justify-center px-[11px] relative shrink-0" data-node-id="68:2918" data-name="Button">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/secondary,#333)] text-center whitespace-nowrap" data-node-id="68:2919">美塑 2</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/secondary,#333)] text-center whitespace-nowrap" data-node-id="68:2919">美塑 2</p>
 </div>
 <div class="bg-[var(--bg\/surface,white)] border border-[#e5e7ed] border-solid content-stretch flex flex-col h-[29px] items-center justify-center px-[11px] relative shrink-0" data-node-id="68:2920" data-name="Button">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/secondary,#333)] text-center whitespace-nowrap" data-node-id="68:2921">秘境调节 1</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/secondary,#333)] text-center whitespace-nowrap" data-node-id="68:2921">秘境调节 1</p>
 </div>
 </div>
 <div class="content-stretch flex flex-col gap-[24px] items-start pl-[36px] pt-[16px] relative shrink-0 w-full" data-node-id="68:2922" data-name="Container">
@@ -589,22 +593,22 @@
 <div class="bg-[#f7f8fa] content-stretch flex gap-[8px] items-center min-h-[78px] p-[16px] relative shrink-0 w-[307px]" data-node-id="68:2924" data-name="Article">
 <div class="content-stretch flex flex-[209_0_0] flex-col gap-[10px] items-start justify-center min-w-px relative" data-node-id="68:2925" data-name="Button">
 <div class="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="68:2926" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[18px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] whitespace-nowrap" data-node-id="68:2927">产后第 11 天 · 11/28</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[18px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] whitespace-nowrap" data-node-id="68:2927">产后第 11 天 · 11/28</p>
 </div>
 <div class="content-stretch flex flex-col items-start relative shrink-0 w-[209px]" data-node-id="68:2928" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[22px] not-italic relative shrink-0 text-[15px] text-[color:var(--text\/secondary,#333)] text-balance whitespace-nowrap" data-node-id="68:2929">产后体态 4D 雕塑 · 第 1 次</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[22px] not-italic relative shrink-0 text-[15px] text-[color:var(--text\/secondary,#333)] text-balance whitespace-nowrap" data-node-id="68:2929">产后体态 4D 雕塑 · 第 1 次</p>
 </div>
 <div class="content-stretch flex gap-[8px] items-start relative shrink-0" data-node-id="68:2930">
 <div class="bg-[var(--brand\/tint,#eaebf2)] content-stretch flex items-center justify-center px-[6px] py-[4px] relative shrink-0" data-node-id="68:2931" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2932">焕活</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2932">焕活</p>
 </div>
 <div class="bg-[var(--brand\/tint,#eaebf2)] content-stretch flex items-center justify-center px-[6px] py-[4px] relative shrink-0" data-node-id="68:2933" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2934">腰围 85cm</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2934">腰围 85cm</p>
 </div>
 </div>
 </div>
 <div class="bg-[var(--brand\/tint,#eaebf2)] content-stretch flex h-[26px] items-center justify-center px-[4px] relative shrink-0 w-[62px]" data-node-id="68:2935" data-name="Button">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] text-center whitespace-nowrap" data-node-id="68:2936">已评价</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] text-center whitespace-nowrap" data-node-id="68:2936">已评价</p>
 </div>
 <div class="absolute content-stretch flex items-center left-[-25px] top-[34.5px]" data-node-id="68:2937">
 <div class="bg-[var(--state\/danger,#1e2046)] border border-[#1e2046] border-solid grid grid-cols-[_12px] grid-rows-[_12px] relative rounded-[7px] shrink-0 size-[14px]" data-node-id="68:2938" data-name="Image - 已完成">
@@ -617,22 +621,22 @@
 <div class="bg-[#f7f8fa] content-stretch flex gap-[8px] items-center min-h-[78px] p-[16px] relative shrink-0 w-[307px]" data-node-id="68:2941" data-name="Article">
 <div class="content-stretch flex flex-[209_0_0] flex-col gap-[10px] items-start justify-center min-w-px relative" data-node-id="68:2942" data-name="Button">
 <div class="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="68:2943" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[18px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] whitespace-nowrap" data-node-id="68:2944">产后第 11 天 · 11/28</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[18px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] whitespace-nowrap" data-node-id="68:2944">产后第 11 天 · 11/28</p>
 </div>
 <div class="content-stretch flex flex-col items-start relative shrink-0 w-[209px]" data-node-id="68:2945" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[22px] not-italic relative shrink-0 text-[15px] text-[color:var(--text\/secondary,#333)] text-balance whitespace-nowrap" data-node-id="68:2946">产后体态 4D 雕塑 · 第 1 次</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[22px] not-italic relative shrink-0 text-[15px] text-[color:var(--text\/secondary,#333)] text-balance whitespace-nowrap" data-node-id="68:2946">产后体态 4D 雕塑 · 第 1 次</p>
 </div>
 <div class="content-stretch flex gap-[8px] items-start relative shrink-0" data-node-id="68:2947">
 <div class="bg-[var(--brand\/tint,#eaebf2)] content-stretch flex items-center justify-center px-[6px] py-[4px] relative shrink-0" data-node-id="68:2948" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2949">焕活</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2949">焕活</p>
 </div>
 <div class="bg-[var(--brand\/tint,#eaebf2)] content-stretch flex items-center justify-center px-[6px] py-[4px] relative shrink-0" data-node-id="68:2950" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2951">腰围 85cm</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2951">腰围 85cm</p>
 </div>
 </div>
 </div>
 <div class="bg-[var(--state\/danger,#1e2046)] content-stretch flex h-[26px] items-center justify-center px-[4px] relative shrink-0 w-[62px]" data-node-id="68:2952" data-name="Button">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--bg\/surface,white)] text-center whitespace-nowrap" data-node-id="68:2953">去评价</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--bg\/surface,white)] text-center whitespace-nowrap" data-node-id="68:2953">去评价</p>
 </div>
 <div class="absolute content-stretch flex items-center left-[-25px] top-[34.5px]" data-node-id="68:2954">
 <div class="bg-[var(--state\/danger,#1e2046)] border border-[#1e2046] border-solid grid grid-cols-[_12px] grid-rows-[_12px] relative rounded-[7px] shrink-0 size-[14px]" data-node-id="68:2955" data-name="Image - 已完成">
@@ -646,17 +650,17 @@
 <div class="bg-[#f7f8fa] border-[#1e2046] border-[0.5px] border-solid content-stretch flex gap-[8px] items-center min-h-[78px] p-[16px] relative shrink-0 w-[307px]" data-node-id="68:2959" data-name="Article">
 <div class="content-stretch flex flex-[209_0_0] flex-col gap-[10px] items-start justify-center min-w-px relative" data-node-id="68:2960" data-name="Button">
 <div class="content-stretch flex flex-col h-[18px] items-start overflow-clip relative shrink-0" data-node-id="68:2961" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[18px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] whitespace-nowrap" data-node-id="68:2962">产后第 20 天 · 12/08</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[18px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] whitespace-nowrap" data-node-id="68:2962">产后第 20 天 · 12/08</p>
 </div>
 <div class="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="68:2963" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[22px] not-italic relative shrink-0 text-[15px] text-[color:var(--text\/primary,black)] text-balance w-full" data-node-id="68:2964">S-Bra 高定美塑 · 第 1 次</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[22px] not-italic relative shrink-0 text-[15px] text-[color:var(--text\/primary,black)] text-balance w-full" data-node-id="68:2964">S-Bra 高定美塑 · 第 1 次</p>
 </div>
 <div class="bg-[var(--brand\/tint,#eaebf2)] content-stretch flex items-center justify-center px-[6px] py-[4px] relative shrink-0" data-node-id="68:2965" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2966">今天 14:00</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2966">今天 14:00</p>
 </div>
 </div>
 <div class="border border-[#1e2046] border-solid content-stretch flex h-[26px] items-center justify-center px-[4px] relative shrink-0 w-[62px]" data-node-id="68:2967" data-name="Button">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] not-italic relative shrink-0 text-[#1e2046] text-[12px] text-center whitespace-nowrap" data-node-id="68:2968">已预约</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[16px] not-italic relative shrink-0 text-[#1e2046] text-[12px] text-center whitespace-nowrap" data-node-id="68:2968">已预约</p>
 </div>
 <div class="absolute bg-[var(--bg\/surface,white)] border border-[#1e2046] border-solid left-[-25.5px] rounded-[7px] size-[14px] top-[45px]" data-node-id="68:2969" data-name="Image - 已完成">
 <div class="absolute left-px size-[10px] top-px" data-node-id="68:2970" data-name="Icon">
@@ -670,24 +674,24 @@
 <div class="bg-[#f7f8fa] content-stretch flex gap-[8px] items-center min-h-[78px] p-[16px] relative shrink-0 w-[307px]" data-node-id="68:2973" data-name="Article">
 <div class="content-stretch flex flex-[279_0_0] flex-col gap-[10px] items-start justify-center min-w-px relative" data-node-id="68:2974" data-name="Button">
 <div class="content-stretch flex flex-col h-[18px] items-start overflow-clip relative shrink-0 w-full" data-node-id="68:2975" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[18px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] whitespace-nowrap" data-node-id="68:2976">产后第 22 天 · 12/09</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[18px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] whitespace-nowrap" data-node-id="68:2976">产后第 22 天 · 12/09</p>
 </div>
 <div class="content-stretch flex flex-col items-start relative shrink-0 w-[279px]" data-node-id="68:2977" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[22px] not-italic relative shrink-0 text-[15px] text-[color:var(--text\/primary,black)] text-balance w-[189px]" data-node-id="68:2978">ROSS&#x27;lite · 第 2 次</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[22px] not-italic relative shrink-0 text-[15px] text-[color:var(--text\/primary,black)] text-balance w-[189px]" data-node-id="68:2978">ROSS&#x27;lite · 第 2 次</p>
 </div>
 <div class="content-stretch flex gap-[8px] items-start relative shrink-0" data-node-id="68:2979">
 <div class="bg-[var(--brand\/tint,#eaebf2)] content-stretch flex items-center justify-center px-[6px] py-[4px] relative shrink-0" data-node-id="68:2980" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2981">愈舒</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2981">愈舒</p>
 </div>
 <div class="bg-[var(--brand\/tint,#eaebf2)] content-stretch flex items-center justify-center px-[6px] py-[4px] relative shrink-0" data-node-id="68:2982" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2983">服务已完成</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2983">服务已完成</p>
 </div>
 </div>
 </div>
 <div class="absolute bg-[var(--bg\/surface,white)] border border-[#b8b8b8] border-solid left-[-25px] rounded-[7px] size-[14px] top-[34.5px]" data-node-id="68:2984" data-name="Image - 未开始">
 </div>
 <div class="bg-[var(--brand\/tint,#eaebf2)] content-stretch flex h-[26px] items-center justify-center px-[4px] relative shrink-0 w-[62px]" data-node-id="68:2985" data-name="Button">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] text-center whitespace-nowrap" data-node-id="68:2986">已预约</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] text-center whitespace-nowrap" data-node-id="68:2986">已预约</p>
 </div>
 </div>
 </div>
@@ -695,24 +699,24 @@
 <div class="bg-[#f7f8fa] content-stretch flex gap-[8px] items-center min-h-[78px] p-[16px] relative shrink-0 w-[307px]" data-node-id="68:2988" data-name="Article">
 <div class="content-stretch flex flex-[279_0_0] flex-col gap-[10px] items-start justify-center min-w-px relative" data-node-id="68:2989" data-name="Button">
 <div class="content-stretch flex flex-col h-[18px] items-start overflow-clip relative shrink-0 w-full" data-node-id="68:2990" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[18px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] whitespace-nowrap" data-node-id="68:2991">产后第 24 天 · 12/11</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[18px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] whitespace-nowrap" data-node-id="68:2991">产后第 24 天 · 12/11</p>
 </div>
 <div class="content-stretch flex flex-col h-[24px] items-start relative shrink-0 w-[279px]" data-node-id="68:2992" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[22px] not-italic relative shrink-0 text-[15px] text-[color:var(--text\/secondary,#333)] text-balance whitespace-nowrap" data-node-id="68:2993">草药灸系列 · 第 1 次</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[22px] not-italic relative shrink-0 text-[15px] text-[color:var(--text\/secondary,#333)] text-balance whitespace-nowrap" data-node-id="68:2993">草药灸系列 · 第 1 次</p>
 </div>
 <div class="content-stretch flex gap-[8px] items-start relative shrink-0" data-node-id="68:2994">
 <div class="bg-[var(--brand\/tint,#eaebf2)] content-stretch flex items-center justify-center px-[6px] py-[4px] relative shrink-0" data-node-id="68:2995" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2996">愈舒</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2996">愈舒</p>
 </div>
 <div class="bg-[var(--brand\/tint,#eaebf2)] content-stretch flex items-center justify-center px-[6px] py-[4px] relative shrink-0" data-node-id="68:2997" data-name="Text">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2998">服务已完成</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[11px] not-italic relative shrink-0 text-[#1e2046] text-[10px] whitespace-nowrap" data-node-id="68:2998">服务已完成</p>
 </div>
 </div>
 </div>
 <div class="absolute bg-[var(--bg\/surface,white)] border border-[#b8b8b8] border-solid left-[-25px] rounded-[7px] size-[14px] top-[34.5px]" data-node-id="68:2999" data-name="Image - 未开始">
 </div>
 <div class="bg-[var(--brand\/tint,#eaebf2)] content-stretch flex h-[26px] items-center justify-center px-[4px] relative shrink-0 w-[62px]" data-node-id="68:3000" data-name="Button">
-<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Medium&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] text-center whitespace-nowrap" data-node-id="68:3001">待排期</p>
+<p class="[word-break:break-word] font-[&#x27;PingFang_SC:Regular&#x27;] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--text\/muted,#999)] text-center whitespace-nowrap" data-node-id="68:3001">待排期</p>
 </div>
 </div>
 </div>
@@ -742,7 +746,7 @@
 <p class="[word-break:break-word] absolute font-[&#x27;Avenir_Next:Demi_Bold&#x27;] leading-[normal] left-0 not-italic right-0 text-[15px] text-black text-center top-[calc(50%-10px)] tracking-[-0.3px]" data-node-id="53:1122">9:41</p>
 </div>
 </div>
-<a href="profile.html" class="absolute block cursor-pointer left-[18px] overflow-clip size-[32px] top-[50px]" data-node-id="53:1123" data-name="返回">
+<a href="profile.html" class="absolute block cursor-pointer left-[18px] overflow-clip size-[32px] top-[50px]" data-node-id="53:1123" data-name="返回" data-interaction-hint="点击返回">
 <div class="absolute bg-[#ffffff99] border-[#97979733] border-[0.5px] border-solid inset-0 rounded-[15.75px]" data-node-id="53:1124" data-name="矩形">
 </div>
 <div class="-translate-y-1/2 absolute h-[17px] left-[11.5px] top-1/2 w-[8.998px]" data-node-id="53:1125" data-name="返回图标">
