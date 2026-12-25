@@ -1972,7 +1972,8 @@ html {
   background-color: #000;
 }
 .artboard {
-  --motion-time-scale: 1.44;
+  --motion-time-scale: 1.728;
+  --interaction-hint-duration: 2.88s;
   width: 375px;
   height: var(--artboard-height);
   margin-inline: auto;
@@ -2048,7 +2049,7 @@ html {
   border-radius: 4px;
   box-shadow: inset 0 0 0 1px #1e20465c, inset 0 0 14px #1e204612;
   pointer-events: none;
-  animation: interaction-hint 2.4s ease-in-out both;
+  animation: interaction-hint var(--interaction-hint-duration) ease-in-out both;
 }
 
 .interaction-hint-label {
@@ -2262,7 +2263,8 @@ html {
 .has-motion .metric-card:not(.play-metric-chart) .chart-reveal,
 .has-motion .waist-detail:not(.play-motion) .chart-reveal { clip-path: inset(0 100% 0 0); }
 .has-motion .profile-chart-trigger:not(.play-motion) .profile-chart .profile-chart-end,
-.has-motion :is(.metric-card, .waist-detail):not(.play-motion) .metric-comparison { opacity: 0; }
+.has-motion .metric-card:not(.play-metric-chart) .metric-comparison,
+.has-motion .waist-detail:not(.play-motion) .metric-comparison { opacity: 0; }
 .has-motion .metric-card:not(.play-motion) .metric-progress { transform: scaleX(0); }
 
 .play-motion .profile-chart,
@@ -2280,7 +2282,8 @@ html {
   animation: metric-progress calc(600ms * var(--motion-time-scale)) ease-out both;
 }
 
-.play-motion .metric-comparison {
+.metric-card.play-metric-chart .metric-comparison,
+.waist-detail.play-motion .metric-comparison {
   animation: metric-comparison calc(670ms * var(--motion-time-scale)) cubic-bezier(.22, .61, .36, 1) calc(330ms * var(--motion-time-scale)) both;
 }
 

@@ -46,7 +46,7 @@
   const records = [...field('records').children];
   const days = records.map(row => row.querySelector('.col-1').textContent.trim()).reverse();
   records.forEach((row, index) => {
-    row.querySelector('.col-2 p').textContent = `${name}测量`;
+    row.querySelector('.col-2 p').textContent = name;
     const [number, suffix] = row.querySelectorAll('.col-3 p');
     number.textContent = values[values.length - 1 - index].toFixed(1);
     suffix.textContent = unit;
@@ -72,8 +72,15 @@
   const high = ticks[0];
   const range = high - ticks.at(-1);
   const y = value => top + (high - value) * (bottom - top) / range;
-  const points = values.map((value, index) => [32 + 272 * index / (values.length - 1), y(value)]);
+  const chartWidth = 323;
+  const plotLeft = 32;
+  const plotRight = chartWidth - 4;
+  const points = values.map((value, index) => [
+    plotLeft + (plotRight - plotLeft) * index / (values.length - 1),
+    y(value),
+  ]);
   const coordinates = points.map(point => point.map(value => value.toFixed(2)).join(',')).join(' ');
+  const endY = points.at(-1)[1].toFixed(2);
   const targetY = y(target);
   field('target-label').textContent = `目标 ≤${target}${unit}`;
   field('target-label').style.inset = `${targetY - 17}px 5px auto auto`;
@@ -84,14 +91,14 @@
   dates.classList.add('metric-detail-days');
   [...dates.children].forEach((label, index) => { label.textContent = days[index]; });
   chart.insertAdjacentHTML('beforeend', `
-    <svg class="chart-reveal metric-detail-trend" viewBox="0 0 323 214" width="323" height="214" aria-hidden="true">
+    <svg class="chart-reveal metric-detail-trend" viewBox="0 0 ${chartWidth} 214" width="${chartWidth}" height="214" aria-hidden="true">
       <defs>
         <linearGradient id="detail-trend-fill" x2="0" y2="1">
           <stop stop-color="#1e2046" stop-opacity=".09"/>
           <stop offset="1" stop-color="#1e2046" stop-opacity=".015"/>
         </linearGradient>
       </defs>
-      <polygon points="${coordinates} 304,${bottom} 32,${bottom}" fill="url(#detail-trend-fill)"/>
+      <polygon points="${coordinates} ${chartWidth},${endY} ${chartWidth},${bottom} ${plotLeft},${bottom}" fill="url(#detail-trend-fill)"/>
       <polyline points="${coordinates}" fill="none" stroke="#1e2046" stroke-width="1.206"
         stroke-linecap="round" stroke-linejoin="round"/>
       ${points.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3.1" fill="#f7f8fa"

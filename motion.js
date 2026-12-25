@@ -40,6 +40,8 @@
     let entryHintsPending = true;
     let hintWait;
     let hintTimer;
+    let replayFrame;
+    let entryTimer;
     const entryHints = new IntersectionObserver((entries, observer) => {
       observer.disconnect();
       if (!hintWait || document.hidden || reducedMotion.matches) return;
@@ -85,6 +87,9 @@
     }
 
     window.addEventListener('pagehide', () => {
+      window.cancelAnimationFrame(replayFrame);
+      replayFrame = undefined;
+      window.clearTimeout(entryTimer);
       hintWait = undefined;
       window.clearTimeout(hintTimer);
       hintTimer = undefined;
@@ -99,7 +104,6 @@
     const scopes = new Map(targets.map(target => [
       target, target.closest('[data-motion-scope]') ?? target,
     ]));
-    const profileChart = document.querySelector('.profile-chart-trigger');
     const observer = new IntersectionObserver(entries => {
       for (const { target, intersectionRatio } of entries) {
         const isMetricCard = target.classList.contains('metric-card');
@@ -121,12 +125,10 @@
       }
     }, { threshold: [0.45, 0.7] });
 
-    let replayFrame;
-    let profileTimer;
     function replayOnEntry() {
       if (document.visibilityState === 'hidden' || replayFrame !== undefined) return;
-      window.clearTimeout(profileTimer);
-      const profileStartAt = performance.now() + 300;
+      window.clearTimeout(entryTimer);
+      const startAt = performance.now() + 400;
       replayFrame = requestAnimationFrame(() => {
         replayFrame = undefined;
         hintWait = undefined;
@@ -142,14 +144,10 @@
 
         // Commit the reset before in-view elements start a new CSS animation.
         void root.offsetWidth;
-        for (const target of targets) {
-          if (target !== profileChart) observer.observe(target);
-        }
-        if (profileChart) {
-          profileTimer = window.setTimeout(() => {
-            if (!document.hidden && !reducedMotion.matches) observer.observe(profileChart);
-          }, Math.ceil(Math.max(0, profileStartAt - performance.now())));
-        }
+        entryTimer = window.setTimeout(() => {
+          if (document.hidden || reducedMotion.matches) return;
+          for (const target of targets) observer.observe(target);
+        }, Math.ceil(Math.max(0, startAt - performance.now())));
       });
     }
 
