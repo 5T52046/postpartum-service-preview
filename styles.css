@@ -2262,10 +2262,17 @@ html {
 .has-motion .profile-chart-trigger:not(.play-motion) .profile-chart,
 .has-motion .metric-card:not(.play-metric-chart) .chart-reveal,
 .has-motion .waist-detail:not(.play-motion) .chart-reveal { clip-path: inset(0 100% 0 0); }
-.has-motion .profile-chart-trigger:not(.play-motion) .profile-chart .profile-chart-end,
+.has-motion .profile-chart-trigger:not(.play-motion) .profile-chart-end,
 .has-motion .metric-card:not(.play-metric-chart) .metric-comparison,
 .has-motion .waist-detail:not(.play-motion) .metric-comparison { opacity: 0; }
 .has-motion .metric-card:not(.play-motion) .metric-progress { transform: scaleX(0); }
+
+.profile-chart-end {
+  top: 1.5px;
+  left: 77px;
+  width: 5px;
+  height: 5px;
+}
 
 .play-motion .profile-chart,
 .metric-card.play-metric-chart .chart-reveal,
@@ -2287,7 +2294,13 @@ html {
   animation: metric-comparison calc(670ms * var(--motion-time-scale)) cubic-bezier(.22, .61, .36, 1) calc(330ms * var(--motion-time-scale)) both;
 }
 
-.waist-detail.play-motion .chart-reveal { animation-fill-mode: backwards; }
+.waist-detail.play-motion .chart-reveal {
+  animation-fill-mode: backwards;
+  animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+[data-metric="weight"] .waist-detail.play-motion .chart-reveal {
+  animation-duration: 3s;
+}
 
 .waist-comparison {
   width: 106px;
@@ -2371,7 +2384,7 @@ html {
   }
 
   .has-motion .profile-chart,
-  .has-motion .profile-chart .profile-chart-end,
+  .has-motion .profile-chart-end,
   .has-motion :is(.metric-card, .waist-detail) .chart-reveal,
   .has-motion .metric-card .metric-progress,
   .has-motion :is(.metric-card, .waist-detail) .metric-comparison {

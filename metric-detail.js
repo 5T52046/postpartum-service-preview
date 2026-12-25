@@ -28,7 +28,8 @@
       routine: '软尺水平绕臀部最宽处，每次对齐同一位置',
     }],
   ]);
-  const metric = metrics.get(params.get('metric'));
+  const metricKey = params.get('metric');
+  const metric = metrics.get(metricKey);
   if (!metric) return;
 
   const { name, unit, target, ticks, values } = metric;
@@ -36,7 +37,9 @@
   const current = values.at(-1);
   const change = (current - values.at(-2)).toFixed(1);
   document.title = title;
-  document.querySelector('main').setAttribute('aria-label', title);
+  const detail = document.querySelector('main');
+  detail.setAttribute('aria-label', title);
+  detail.dataset.metric = metricKey;
   field('name').textContent = name;
   field('icon').querySelector('img').src = metric.icon;
   field('goal').textContent = `目标 ≤${target}${unit} · 已完成 30%`;
