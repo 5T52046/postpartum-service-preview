@@ -2158,3 +2158,85 @@
     }
   }
 }
+
+/* Recovery metrics */
+.metric-rail {
+  display: flex;
+  align-items: center;
+  align-self: flex-start;
+  flex-shrink: 0;
+  gap: 30px;
+  width: 323px;
+  padding-inline-end: 85px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  cursor: grab;
+  user-select: none;
+}
+
+.metric-rail::-webkit-scrollbar { display: none; }
+.metric-rail[data-dragging] { cursor: grabbing; scroll-snap-type: none; }
+.metric-rail img { pointer-events: none; }
+.metric-card { scroll-snap-align: start; }
+.metric-rail:focus-visible,
+.metric-card:focus-visible { outline: 2px solid #1e2046; outline-offset: -2px; }
+
+.has-motion .profile-chart-trigger:not(.play-motion) .profile-chart,
+.has-motion .metric-card:not(.play-motion) .chart-reveal { clip-path: inset(0 100% 0 0); }
+.has-motion .profile-chart-trigger:not(.play-motion) .profile-chart .profile-chart-end,
+.has-motion .metric-card:not(.play-motion) .metric-comparison { opacity: 0; }
+.has-motion .metric-card:not(.play-motion) .metric-progress { transform: scaleX(0); }
+
+.play-motion .profile-chart,
+.play-motion .chart-reveal {
+  animation: chart-reveal 800ms cubic-bezier(.22, .61, .36, 1) both;
+}
+
+.play-motion .profile-chart-end {
+  animation: chart-end 180ms ease-out 650ms both;
+}
+
+.play-motion .metric-progress {
+  transform-origin: left;
+  animation: metric-progress 600ms ease-out both;
+}
+
+.play-motion .metric-comparison {
+  animation: metric-comparison 670ms cubic-bezier(.22, .61, .36, 1) 330ms both;
+}
+
+@keyframes chart-reveal {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0); }
+}
+
+@keyframes chart-end {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes metric-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes metric-comparison {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .has-motion .profile-chart,
+  .has-motion .profile-chart .profile-chart-end,
+  .has-motion .metric-card .chart-reveal,
+  .has-motion .metric-card .metric-progress,
+  .has-motion .metric-card .metric-comparison {
+    animation: none;
+    clip-path: none;
+    opacity: 1;
+    transform: none;
+  }
+}
