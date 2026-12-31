@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>瘢痕护理图示 · 方案对比</title>
+  <style>
+    :root { --brand:#1e2046; --page:#f7f8fa; --tint:#e9ecf4; --muted:#999; --line:#dfe2ed; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--page); color:var(--brand); font-family:"PingFang SC","Hiragino Sans GB",system-ui,sans-serif; }
+    main { max-width:1040px; margin:0 auto; padding:36px 22px 56px; }
+    h1 { margin:0; font-size:24px; line-height:32px; font-weight:600; }
+    .lead { margin:8px 0 0; color:#666; font-size:14px; line-height:22px; }
+    .hint { display:inline-flex; margin-top:14px; padding:6px 12px; border-radius:999px; background:var(--brand); color:#fff; font-size:12px; line-height:18px; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin-top:24px; }
+    .option { display:flex; flex-direction:column; min-width:0; padding:20px; border-radius:16px; background:#fff; box-shadow:0 6px 24px rgba(30,32,70,.05); }
+    .option-head { display:flex; align-items:baseline; gap:10px; }
+    .num { color:var(--brand); font:700 13px/20px "DIN Alternate",sans-serif; letter-spacing:.08em; }
+    .name { font-size:16px; line-height:24px; font-weight:600; }
+    .desc { margin:6px 0 0; color:#777; font-size:12px; line-height:19px; min-height:38px; }
+    .figure { display:grid; place-items:center; margin-top:14px; padding:12px 8px 4px; border-radius:12px; background:var(--page); }
+    svg { display:block; width:100%; max-width:320px; height:auto; overflow:visible; }
+    .tissue { fill:var(--tint); }
+    .scar { fill:none; stroke:var(--brand); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+    .hairline { fill:none; stroke:#aeb5ca; stroke-width:1.2; stroke-linecap:round; stroke-linejoin:round; }
+    .arrow { fill:none; stroke:var(--brand); stroke-width:1.4; stroke-linecap:round; stroke-linejoin:round; }
+    .dot { fill:var(--brand); }
+    .hollow { fill:#fff; stroke:var(--brand); stroke-width:1.2; }
+    .label { fill:var(--muted); font:400 11px/16px "PingFang SC",sans-serif; }
+    .mini { fill:var(--brand); font:500 10px/14px "PingFang SC",sans-serif; }
+    .dash { fill:none; stroke:#9ba3ba; stroke-width:1.2; stroke-linecap:round; stroke-dasharray:2 5; }
+    @media (max-width:720px) { main { padding:24px 16px 40px; } .grid { grid-template-columns:1fr; gap:14px; } .option { padding:16px; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>瘢痕护理图示 · 方案对比</h1>
+  <p class="lead">围绕「沿切口进行轻柔松解」提供 6 种更直观的表达方式。</p>
+  <span class="hint">回复编号（01–06）即可选用</span>
+  <section class="grid" aria-label="瘢痕护理图示方案">
+
+    <article class="option">
+      <div class="option-head"><span class="num">01</span><h2 class="name">切口线＋向外推展</h2></div>
+      <p class="desc">用切口线、缝线点与向两侧推展的箭头，直接表达「沿切口轻柔松解」。</p>
+      <div class="figure">
+        <svg viewBox="0 0 303 92" role="img" aria-label="沿切口向两侧轻柔松解示意图">
+          <rect class="tissue" x="54" y="23" width="195" height="34" rx="17"/>
+          <path class="hairline" d="M78 40H225"/>
+          <path class="scar" d="M117 40H186"/>
+          <path class="hairline" d="M136 34v12M151.5 34v12M167 34v12"/>
+          <path class="arrow" d="M106 40H82m7-5-7 5 7 5M197 40h24m-7-5 7 5-7 5"/>
+          <text class="label" x="151.5" y="78" text-anchor="middle">沿切口向两侧轻柔松解</text>
+        </svg>
+      </div>
+    </article>
+
+    <article class="option">
+      <div class="option-head"><span class="num">02</span><h2 class="name">分层松解</h2></div>
+      <p class="desc">用三层组织与中间粘连带表达「逐层松解」，更偏专业、医学示意。</p>
+      <div class="figure">
+        <svg viewBox="0 0 303 92" role="img" aria-label="分层松解粘连示意图">
+          <path class="hairline" d="M48 23c22-6 38 6 58 0s36 6 54 0 36 6 55 0 32 6 55 0"/>
+          <path class="hairline" d="M48 40c22-6 38 6 58 0s36 6 54 0 36 6 55 0 32 6 55 0"/>
+          <path class="hairline" d="M48 57c22-6 38 6 58 0s36 6 54 0 36 6 55 0 32 6 55 0"/>
+          <rect class="scar" x="147" y="15" width="9" height="52" rx="4.5"/>
+          <path class="arrow" d="M133 23H111m7-4-7 4 7 4M170 23h22m-7-4 7 4-7 4M133 57H111m7-4-7 4 7 4M170 57h22m-7-4 7 4-7 4"/>
+          <text class="label" x="151.5" y="82" text-anchor="middle">逐层松解粘连</text>
+        </svg>
+      </div>
+    </article>
+
+    <article class="option">
+      <div class="option-head"><span class="num">03</span><h2 class="name">硬结 → 柔软</h2></div>
+      <p class="desc">用「团块 → 柔顺曲线」的前后对比，突出松解后的触感变化。</p>
+      <div class="figure">
+        <svg viewBox="0 0 303 92" role="img" aria-label="由硬结到柔软的对比示意图">
+          <path class="tissue" d="M58 48c2-14 8-22 18-22 7 0 10 4 17 2 7-2 10-7 18-5 11 3 11 15 9 25-11 9-31 12-48 8-8-2-13-5-14-8Z"/>
+          <path class="scar" d="M63 43c5-6 9 5 14-1s9-7 14-2 9 7 14 3 7-4 12 1"/>
+          <path class="arrow" d="M132 44h38m-7-5 7 5-7 5"/>
+          <path class="tissue" d="M186 44c10-15 20 12 30 0s20 12 30 0v17c-10 12-20-12-30 0s-20-12-30 0Z"/>
+          <path class="scar" d="M190 44c10-15 20 12 30 0s20 12 30 0"/>
+          <text class="label" x="86" y="78" text-anchor="middle">硬结</text>
+          <text class="label" x="216" y="78" text-anchor="middle">柔软</text>
+        </svg>
+      </div>
+    </article>
+
+    <article class="option">
+      <div class="option-head"><span class="num">04</span><h2 class="name">指腹小圈轻揉</h2></div>
+      <p class="desc">两枚指腹与环形箭头，动作感最强，一眼能看懂「轻揉」。</p>
+      <div class="figure">
+        <svg viewBox="0 0 303 92" role="img" aria-label="指腹在切口两侧轻揉示意图">
+          <path class="scar" d="M94 53H209"/>
+          <ellipse class="tissue" cx="105" cy="29" rx="17" ry="21"/>
+          <ellipse class="scar" cx="105" cy="29" rx="17" ry="21"/>
+          <ellipse class="tissue" cx="198" cy="29" rx="17" ry="21"/>
+          <ellipse class="scar" cx="198" cy="29" rx="17" ry="21"/>
+          <path class="dash" d="M74 29a31 22 0 1 0 16-19M229 29a31 22 0 1 1-16-19"/>
+          <path class="arrow" d="m88 12 3-7 7 3M215 12l-3-7-7 3"/>
+          <text class="label" x="151.5" y="80" text-anchor="middle">指腹带动，小圈轻揉</text>
+        </svg>
+      </div>
+    </article>
+
+    <article class="option">
+      <div class="option-head"><span class="num">05</span><h2 class="name">定点松解</h2></div>
+      <p class="desc">在切口线上标注三个松解点，视觉最简洁，也最接近现在的图形体量。</p>
+      <div class="figure">
+        <svg viewBox="0 0 303 92" role="img" aria-label="沿切口三个位置定点松解示意图">
+          <rect class="tissue" x="51" y="37" width="201" height="16" rx="8"/>
+          <path class="scar" d="M83 45H220"/>
+          <circle class="hollow" cx="108" cy="45" r="6"/>
+          <circle class="hollow" cx="151.5" cy="45" r="6"/>
+          <circle class="hollow" cx="195" cy="45" r="6"/>
+          <path class="arrow" d="M108 27v7m-4-3 4 4 4-4M151.5 24v11m-4-3 4 4 4-4M195 27v7m-4-3 4 4 4-4"/>
+          <text class="label" x="151.5" y="78" text-anchor="middle">沿切口选择位置，轻柔松解</text>
+        </svg>
+      </div>
+    </article>
+
+    <article class="option">
+      <div class="option-head"><span class="num">06</span><h2 class="name">滑动范围</h2></div>
+      <p class="desc">用一条细尺与轴向双箭头表示松解路径，干净克制。</p>
+      <div class="figure">
+        <svg viewBox="0 0 303 92" role="img" aria-label="沿切口滑动范围示意图">
+          <path class="hairline" d="M60 42H243"/>
+          <path class="arrow" d="M84 42H61m8-5-8 5 8 5M219 42h23m-8-5 8 5-8 5"/>
+          <rect class="scar" x="138" y="27" width="27" height="30" rx="13.5"/>
+          <circle class="dot" cx="151.5" cy="42" r="3"/>
+          <path class="dash" d="M84 61h135"/>
+          <path class="hairline" d="M84 56v10M219 56v10"/>
+          <text class="label" x="151.5" y="82" text-anchor="middle">沿切口缓慢滑动松解</text>
+        </svg>
+      </div>
+    </article>
+
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>盆底肌力图示 · 方案对比</title>
+  <style>
+    :root { --brand:#1e2046; --page:#f7f8fa; --tint:#e9ecf4; --muted:#999; --line:#dfe2ed; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--page); color:var(--brand); font-family:"PingFang SC","Hiragino Sans GB",system-ui,sans-serif; }
+    main { max-width:1040px; margin:0 auto; padding:36px 22px 56px; }
+    h1 { margin:0; font-size:24px; line-height:32px; font-weight:600; }
+    .lead { margin:8px 0 0; color:#666; font-size:14px; line-height:22px; }
+    .hint { display:inline-flex; margin-top:14px; padding:6px 12px; border-radius:999px; background:var(--brand); color:#fff; font-size:12px; line-height:18px; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin-top:24px; }
+    .option { display:flex; flex-direction:column; min-width:0; padding:20px; border-radius:16px; background:#fff; box-shadow:0 6px 24px rgba(30,32,70,.05); }
+    .option-head { display:flex; align-items:baseline; gap:10px; }
+    .num { color:var(--brand); font:700 13px/20px "DIN Alternate",sans-serif; letter-spacing:.08em; }
+    .name { font-size:16px; line-height:24px; font-weight:600; }
+    .desc { margin:6px 0 0; color:#777; font-size:12px; line-height:19px; min-height:38px; }
+    .figure { display:grid; place-items:center; margin-top:14px; padding:12px 8px 4px; border-radius:12px; background:var(--page); }
+    svg { display:block; width:100%; max-width:320px; height:auto; overflow:visible; }
+    .tissue { fill:var(--tint); }
+    .line { fill:none; stroke:var(--brand); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+    .soft { fill:none; stroke:#aeb5ca; stroke-width:1.2; stroke-linecap:round; stroke-linejoin:round; }
+    .arrow { fill:none; stroke:var(--brand); stroke-width:1.4; stroke-linecap:round; stroke-linejoin:round; }
+    .dot { fill:var(--brand); }
+    .hollow { fill:#fff; stroke:var(--brand); stroke-width:1.2; }
+    .faint { fill:none; stroke:var(--line); stroke-width:4; stroke-linecap:round; stroke-linejoin:round; }
+    .faint-fill { fill:var(--line); }
+    .muscle-band { fill:var(--tint); stroke:var(--brand); stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+    .muscle-fiber { fill:none; stroke:#aeb5ca; stroke-width:1.1; stroke-linecap:round; }
+    .label { fill:var(--muted); font:400 11px/16px "PingFang SC",sans-serif; }
+    .small { fill:var(--brand); font:500 10px/14px "PingFang SC",sans-serif; }
+    @media (max-width:720px) { main { padding:24px 16px 40px; } .grid { grid-template-columns:1fr; gap:14px; } .option { padding:16px; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>盆底肌力图示 · 方案对比</h1>
+  <p class="lead">围绕「等级越高，代表收缩与维持能力越好」，把盆底肌的形象融入 6 种表达方式。</p>
+  <span class="hint">回复编号（01–06）即可选用</span>
+  <section class="grid" aria-label="盆底肌力图示方案">
+
+    <article class="option">
+      <div class="option-head"><span class="num">01</span><h2 class="name">吊床托举</h2></div>
+      <p class="desc">把盆底肌画成一张带肌纤维的吊床，用向上箭头表达托举、收紧。</p>
+      <div class="figure">
+        <svg viewBox="0 0 303 134" role="img" aria-label="盆底肌像吊床向上托举示意">
+          <circle class="tissue" cx="151.5" cy="30" r="12"/>
+          <circle class="hollow" cx="151.5" cy="30" r="12"/>
+          <path class="arrow" d="M151.5 90V50m-6 6 6-6 6 6"/>
+          <path class="muscle-band" d="M64 82C84 102 112 109 151.5 109C191 109 219 102 239 82C221 96 191 102 151.5 102C112 102 82 96 64 82Z"/>
+          <path class="muscle-fiber" d="M88 90l4 7M108 97l3 7M132 101l1 7M170 101l-1 7M194 97l-3 7M216 90l-4 7"/>
+          <text class="label" x="151.5" y="127" text-anchor="middle">盆底肌像吊床，向上承托</text>
+        </svg>
+      </div>
+    </article>
+
+    <article class="option">
+      <div class="option-head"><span class="num">02</span><h2 class="name">弹性回弹</h2></div>
+      <p class="desc">用盆底肌弹性弧线和上下箭头，表达收缩与回弹能力。</p>
+      <div class="figure">
+        <svg viewBox="0 0 303 134" role="img" aria-label="盆底肌弹性回弹示意">
+          <path class="line" d="M82 86C106 58 128 48 151.5 48s45.5 10 70 38"/>
+          <circle class="hollow" cx="151.5" cy="48" r="5.5"/>
+          <path class="arrow" d="M151.5 41V25m-6 6 6-6 6 6"/>
+          <path class="muscle-band" d="M64 82C84 102 112 109 151.5 109C191 109 219 102 239 82C221 96 191 102 151.5 102C112 102 82 96 64 82Z"/>
+          <path class="muscle-fiber" d="M88 90l4 7M108 97l3 7M132 101l1 7M170 101l-1 7M194 97l-3 7M216 90l-4 7"/>
+          <text class="label" x="151.5" y="127" text-anchor="middle">盆底肌收缩更有回弹</text>
+        </svg>
+      </div>
+    </article>
+
+    <article class="option">
+      <div class="option-head"><span class="num">03</span><h2 class="name">五级阶梯</h2></div>
+      <p class="desc">五级台阶站在盆底肌上，逐级抬高，圆点落在第 3 级。</p>
+      <div class="figure">
+        <svg viewBox="0 0 303 134" role="img" aria-label="盆底肌力五级阶梯示意：当前 3 级">
+          <path class="line" d="M66 86h28v-8h28v-8h28"/>
+          <path class="soft" d="M150 70h28v-8h28v-8h28"/>
+          <circle class="dot" cx="136" cy="66" r="4.5"/>
+          <text class="small" x="80" y="79" text-anchor="middle">1</text>
+          <text class="small" x="108" y="71" text-anchor="middle">2</text>
+          <text class="small" x="136" y="63" text-anchor="middle">3</text>
+          <text class="label" x="164" y="55" text-anchor="middle">4</text>
+          <text class="label" x="192" y="47" text-anchor="middle">5</text>
+          <path class="muscle-band" d="M64 82C84 102 112 109 151.5 109C191 109 219 102 239 82C221 96 191 102 151.5 102C112 102 82 96 64 82Z"/>
+          <path class="muscle-fiber" d="M88 90l4 7M108 97l3 7M132 101l1 7M170 101l-1 7M194 97l-3 7M216 90l-4 7"/>
+          <text class="label" x="151.5" y="127" text-anchor="middle">盆底肌力 3 / 5 级</text>
+        </svg>
+      </div>
+    </article>
+
+    <article class="option">
+      <div class="option-head"><span class="num">04</span><h2 class="name">力量表盘</h2></div>
+      <p class="desc">半圆力量表盘立在盆底肌上，指针直接指向当前等级。</p>
+      <div class="figure">
+        <svg viewBox="0 0 303 134" role="img" aria-label="盆底肌力表盘示意：当前 3 级，共 5 级">
+          <path class="line" d="M110.2 70.9A44 44 0 0 1 126.3 50M126.3 50A44 44 0 0 1 151.5 42"/>
+          <path class="faint" d="M151.5 42A44 44 0 0 1 176.7 50M176.7 50A44 44 0 0 1 192.8 70.9"/>
+          <circle class="dot" cx="110.2" cy="70.9" r="4"/>
+          <circle class="dot" cx="126.3" cy="50" r="4"/>
+          <circle class="dot" cx="151.5" cy="42" r="4"/>
+          <circle class="hollow" cx="176.7" cy="50" r="4"/>
+          <circle class="hollow" cx="192.8" cy="70.9" r="4"/>
+          <path class="line" d="M151.5 85V48"/>
+          <circle class="dot" cx="151.5" cy="85" r="5"/>
+          <path class="muscle-band" d="M64 82C84 102 112 109 151.5 109C191 109 219 102 239 82C221 96 191 102 151.5 102C112 102 82 96 64 82Z"/>
+          <path class="muscle-fiber" d="M88 90l4 7M108 97l3 7M132 101l1 7M170 101l-1 7M194 97l-3 7M216 90l-4 7"/>
+          <text class="label" x="151.5" y="127" text-anchor="middle">盆底肌力 3 / 5 级</text>
+        </svg>
+      </div>
+    </article>
+
+    <article class="option">
+      <div class="option-head"><span class="num">05</span><h2 class="name">收缩波纹</h2></div>
+      <p class="desc">从盆底肌向上扩散的收缩波纹，前三圈点亮。</p>
+      <div class="figure">
+        <svg viewBox="0 0 303 134" role="img" aria-label="盆底肌收缩波纹示意：当前 3 级">
+          <path class="line" d="M135.5 82A16 16 0 0 1 167.5 82M126.5 82A25 25 0 0 1 176.5 82M117.5 82A34 34 0 0 1 185.5 82"/>
+          <path class="faint" d="M108.5 82A43 43 0 0 1 194.5 82M99.5 82A52 52 0 0 1 203.5 82"/>
+          <circle class="dot" cx="151.5" cy="82" r="4"/>
+          <path class="muscle-band" d="M64 82C84 102 112 109 151.5 109C191 109 219 102 239 82C221 96 191 102 151.5 102C112 102 82 96 64 82Z"/>
+          <path class="muscle-fiber" d="M88 90l4 7M108 97l3 7M132 101l1 7M170 101l-1 7M194 97l-3 7M216 90l-4 7"/>
+          <text class="label" x="151.5" y="127" text-anchor="middle">盆底肌收缩与维持 3 级</text>
+        </svg>
+      </div>
+    </article>
+
+    <article class="option">
+      <div class="option-head"><span class="num">06</span><h2 class="name">五格信号条</h2></div>
+      <p class="desc">五根能量条立在盆底肌上，前三根点亮，直观表达 3 / 5 级。</p>
+      <div class="figure">
+        <svg viewBox="0 0 303 134" role="img" aria-label="盆底肌力五格信号条示意：当前 3 级">
+          <path class="soft" d="M68 86H236"/>
+          <rect class="dot" x="76" y="70" width="24" height="16" rx="3"/>
+          <rect class="dot" x="108" y="60" width="24" height="26" rx="3"/>
+          <rect class="dot" x="140" y="50" width="24" height="36" rx="3"/>
+          <rect class="faint-fill" x="172" y="38" width="24" height="48" rx="3"/>
+          <rect class="faint-fill" x="204" y="26" width="24" height="60" rx="3"/>
+          <path class="muscle-band" d="M64 82C84 102 112 109 151.5 109C191 109 219 102 239 82C221 96 191 102 151.5 102C112 102 82 96 64 82Z"/>
+          <path class="muscle-fiber" d="M88 90l4 7M108 97l3 7M132 101l1 7M170 101l-1 7M194 97l-3 7M216 90l-4 7"/>
+          <text class="label" x="151.5" y="127" text-anchor="middle">盆底肌力 3 / 5 级</text>
+        </svg>
+      </div>
+    </article>
+
+  </section>
+</main>
+</body>
+</html>

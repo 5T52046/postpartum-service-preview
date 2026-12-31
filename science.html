@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>产后健康科普 · 产康服务</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="flow.css?v=705819eefe01">
+  <script src="flow.js?v=88ef4e1bc87b" defer></script>
+<style id="design-variants-runtime-overrides">
+  html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > h1:nth-of-type(1) { font-size: 15px !important; }
+  html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > h2:nth-of-type(1) { font-size: 14px !important; }
+  html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > h2:nth-of-type(1) { font-size: 14px !important; }
+  html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > h2:nth-of-type(1) { font-size: 14px !important; }
+  html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(5) > a:nth-of-type(1) { width: 339px !important; height: 44px !important; }
+  html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) { font-size: 12px !important; line-height: 18px !important; color: #999999 !important; font-weight: 400 !important; }
+  html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1) { font-size: 12px !important; line-height: 18px !important; color: #999999 !important; }
+  html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1) { width: 339px !important; height: 44px !important; font-size: 13px !important; line-height: 18px !important; color: #FFFFFF !important; background-color: #1E2046 !important; }
+</style>
+</head>
+<body>
+<main class="artboard flow-artboard" aria-label="产后健康科普">
+  <header class="flow-navigation" data-component="Navigation/顶部栏" data-variant="模式=返回" data-figma-source="716:155">
+    <div class="bella-status" data-component="Platform/状态栏" aria-hidden="true">
+      <span class="bella-status-time">9:41</span>
+      <img class="bella-status-cell" src="assets/19d59dccdb5d5256.svg" alt="">
+      <img class="bella-status-wifi" src="assets/fa4513158660c688.svg" alt="">
+      <img class="bella-status-battery" src="assets/75d4be9641b6ec26.svg" alt="">
+    </div>
+    <a class="bella-back" href="consult.html" aria-label="返回"><img src="assets/fb304ff1e31e4230.svg" alt=""></a>
+    <img class="bella-capsule" src="assets/617acaa5fbb1f2ed.svg" alt="">
+  </header>
+  <div class="flow-body">
+    <div class="flow-reading" id="science-root"></div>
+    <script>
+    (() => {
+      const topics = {
+        pelvic: {
+          title: '盆底肌力',
+          subtitle: '等级越高，代表收缩与维持能力越好',
+          whyTitle: '为什么产后要关注它',
+          why: '孕期负重与分娩牵拉会让盆底肌松弛，它是漏尿、脏器脱垂的第一道防线，产后 42 天内是修复黄金期',
+          cesarean: { why: '剖宫产同样经历孕期负重，盆底肌力下降常见，不能因为「没有顺产」而忽略评估' },
+          symptom: { title: '产后漏尿 · 坠胀感', copy: '出现以上情况建议尽早评估，越早干预恢复越快' },
+          project: { title: '盆底修复（生物反馈训练）', copy: '由康复师评估后定制次数与节奏 · 可先做免费评估' }
+        },
+        diastasis: {
+          title: '腹直肌分离',
+          subtitle: '两侧腹直肌分开，中间为分离宽度',
+          whyTitle: '为什么产后要关注它',
+          why: '孕期腹部被撑开，产后 2 指以内多可自行恢复，2 指以上需要干预，否则腰背酸痛、腹部松垮难以改善',
+          cesarean: {
+            why: '剖宫产切口让腹壁力量恢复更慢，腹直肌分离需要更早评估、更温和地干预',
+            symptom: { title: '腹部松垮 · 起身费力', copy: '出现以上情况建议尽早评估，越早干预恢复越快' }
+          },
+          symptom: { title: '腹部松垮 · 腰背酸痛', copy: '出现以上情况建议尽早评估，越早干预恢复越快' },
+          project: { title: '腹直肌修复（手法 + 电刺激）', copy: '由康复师评估后定制次数与节奏 · 可先做免费评估' }
+        },
+        pelvis: {
+          title: '骨盆稳定性',
+          subtitle: '分娩后通常需要 3~4 个月回稳',
+          whyTitle: '为什么产后要关注它',
+          why: '分娩期激素让骨盆韧带松弛，通常需要 3~4 个月回稳，及时干预能改善胯宽与走姿',
+          symptom: { title: '胯宽 · 走姿改变', copy: '出现以上情况建议尽早评估，越早干预恢复越快' },
+          project: { title: '骨盆修复（手法复位）', copy: '由康复师评估后定制次数与节奏 · 可先做免费评估' }
+        },
+        scar: {
+          title: '瘢痕护理',
+          subtitle: '沿切口进行轻柔松解',
+          whyTitle: '为什么产后要关注它',
+          why: '切口愈合期需要专业松解与护理，避免瘢痕增生、粘连影响核心稳定性',
+          symptom: { title: '瘢痕增生 · 粘连不适', copy: '出现以上情况建议尽早评估，越早干预恢复越快' },
+          project: { title: '瘢痕护理（手法松解）', copy: '由康复师评估后定制次数与节奏 · 可先做免费评估' }
+        }
+      };
+      const params = new URLSearchParams(location.search);
+      const requestedTopic = params.get('topic');
+      const topic = Object.hasOwn(topics, requestedTopic) ? requestedTopic : 'pelvic';
+      const icons = {"why": "<svg class=\"flow-concern-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 10v6m0-9h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z\"/></svg>", "symptoms": "<svg class=\"flow-concern-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 12h4l2-5 4 10 2-5h6\"/></svg>", "directions": "<svg class=\"flow-concern-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 18 10 12l4 3 6-9m-5 0h5v5\"/></svg>", "pelvic": "<svg class=\"flow-concern-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7c0 5 3 9 8 9s8-4 8-9M12 13V6m-3 3 3-3 3 3\"/></svg>", "diastasis": "<svg class=\"flow-concern-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 4H6v16h3zm9 0h-3v16h3zM12 5v2m0 4v2m0 4v2\"/></svg>", "pelvis": "<svg class=\"flow-concern-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 18c-2 0-2-4-5-5S3 9 4 6c2-2 5 0 8 3 3-3 6-5 8-3 1 3 0 6-3 7s-3 5-5 5Z\"/></svg>", "scar": "<svg class=\"flow-concern-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 8h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2Zm5 0v8m4-8v8\"/></svg>"};
+      const rawBack = params.get('back') || '';
+      const advisorBack = /^[a-z0-9-]+\.html(?:\?[^#]*)?(?:#[^ ]*)?$/i.test(rawBack) ? rawBack : 'consult.html';
+      const birth = params.get('birth') === 'cesarean' ? 'cesarean' : 'vaginal';
+      const base = topics[topic];
+      const c = birth === 'cesarean' && base.cesarean ? { ...base, ...base.cesarean } : base;
+      const figures = {"pelvic": "<div class=\"flow-reading-card flow-science-figure flow-strength-card\">\n        <div class=\"flow-strength-scale\">\n          <svg class=\"flow-strength-ruler\" viewBox=\"0 0 303 69\" role=\"img\" aria-label=\"\u76c6\u5e95\u808c\u529b\u7b49\u7ea7\u793a\u610f\uff1a3 \u7ea7\uff0c\u5171 5 \u7ea7\">\n            <path class=\"flow-ruler-rail\" d=\"M28 38H270\"/>\n            <path pathLength=\"1\" class=\"flow-ruler-rail-active\" d=\"M28 38H149\"/>\n            <path class=\"flow-ruler-tick is-active\" d=\"M28 28v20\"/><path class=\"flow-ruler-tick is-active\" d=\"M88.5 28v20\"/><path class=\"flow-ruler-tick is-active\" d=\"M149 28v20\"/><path class=\"flow-ruler-tick\" d=\"M209.5 28v20\"/><path class=\"flow-ruler-tick\" d=\"M270 28v20\"/>\n            <text x=\"28\" y=\"69\" text-anchor=\"middle\">1</text><text x=\"88.5\" y=\"69\" text-anchor=\"middle\">2</text><text x=\"149\" y=\"69\" text-anchor=\"middle\">3</text><text x=\"209.5\" y=\"69\" text-anchor=\"middle\">4</text><text x=\"270\" y=\"69\" text-anchor=\"middle\">5</text>\n            <circle class=\"flow-ruler-knob\" cx=\"149\" cy=\"38\" r=\"7\"/>\n            <circle class=\"flow-ruler-dot\" cx=\"149\" cy=\"38\" r=\"2.5\"/>\n          </svg>\n        </div>\n    </div>", "diastasis": "<div class=\"flow-reading-card flow-science-figure\">\n        <svg class=\"flow-diagram\" viewBox=\"0 0 303 77.5\" role=\"img\" aria-label=\"\u8179\u76f4\u808c\u5206\u79bb\u793a\u610f\uff1a\u4e24\u4fa7\u8179\u76f4\u808c\u5206\u5f00\uff0c\u4e2d\u95f4\u4e3a\u5206\u79bb\u5bbd\u5ea6\">\n          <rect x=\"46\" y=\"8\" width=\"34\" height=\"48\" rx=\"10\" class=\"flow-diagram-muscle\"/>\n          <rect x=\"223\" y=\"8\" width=\"34\" height=\"48\" rx=\"10\" class=\"flow-diagram-muscle\"/>\n          <path d=\"M151.5 4v58\" class=\"flow-diagram-axis\"/>\n          <path d=\"M80 37h143\" pathLength=\"1\" class=\"flow-diagram-measure\"/>\n          <path d=\"m91 30-11 7 11 7M212 30l11 7-11 7\" class=\"flow-diagram-arrow\"/>\n          <text x=\"151.5\" y=\"23\" text-anchor=\"middle\" class=\"flow-diagram-label\">\u5206\u79bb\u5bbd\u5ea6</text>\n          <text x=\"63\" y=\"76\" text-anchor=\"middle\" class=\"flow-diagram-caption\">\u8179\u76f4\u808c</text>\n          <text x=\"240\" y=\"76\" text-anchor=\"middle\" class=\"flow-diagram-caption\">\u8179\u76f4\u808c</text>\n        </svg>\n    </div>", "pelvis": "<div class=\"flow-reading-card flow-science-figure\">\n        <svg class=\"flow-diagram\" viewBox=\"0 0 303 62.5\" role=\"img\" aria-label=\"\u9aa8\u76c6\u7a33\u5b9a\u6027\u793a\u610f\u56fe\uff1a\u5206\u5a29\u540e\u901a\u5e38\u9700\u8981 3~4 \u4e2a\u6708\u56de\u7a33\">\n          <path d=\"M30 35H270\" pathLength=\"1\" class=\"flow-diagram-track\"/>\n          <rect x=\"194\" y=\"30\" width=\"58\" height=\"10\" rx=\"5\" class=\"flow-diagram-range\"/>\n          <circle cx=\"30\" cy=\"35\" r=\"5\" class=\"flow-diagram-dot\"/>\n          <path d=\"M271 35h5m-4-4 4 4-4 4\" class=\"flow-diagram-arrow\"/>\n          <text x=\"223\" y=\"16\" text-anchor=\"middle\" class=\"flow-diagram-label\">3~4 \u4e2a\u6708\u56de\u7a33</text>\n          <text x=\"30\" y=\"61\" text-anchor=\"middle\" class=\"flow-diagram-caption\">\u4ea7\u540e</text>\n        </svg>\n    </div>", "scar": "<div class=\"flow-reading-card flow-science-figure\">\n    <svg class=\"flow-diagram\" viewBox=\"0 0 303 112\" role=\"img\" aria-label=\"\u7622\u75d5\u62a4\u7406\u5206\u5c42\u677e\u89e3\u793a\u610f\uff1a\u4e09\u5c42\u7ec4\u7ec7\u4e2d\u95f4\u7684\u7c98\u8fde\u5e26\u5411\u4e24\u4fa7\u677e\u5f00\">\n      <path pathLength=\"1\" class=\"flow-scar-layer\" d=\"M28 28c7 0 13-3 20-5c22-6 38 6 58 0s36 6 54 0 36 6 55 0 32 6 55 0c7-2 13-3 20 0\"/>\n      <path pathLength=\"1\" class=\"flow-scar-layer\" d=\"M28 45c7 0 13-3 20-5c22-6 38 6 58 0s36 6 54 0 36 6 55 0 32 6 55 0c7-2 13-3 20 0\"/>\n      <path pathLength=\"1\" class=\"flow-scar-layer\" d=\"M28 62c7 0 13-3 20-5c22-6 38 6 58 0s36 6 54 0 36 6 55 0 32 6 55 0c7-2 13-3 20 0\"/>\n      <rect class=\"flow-scar-adhesion\" x=\"147\" y=\"15\" width=\"9\" height=\"52\" rx=\"4.5\"/>\n      <path class=\"flow-diagram-arrow\" d=\"M133 23H111m7-4-7 4 7 4M170 23h22m-7-4 7 4-7 4M133 57H111m7-4-7 4 7 4M170 57h22m-7-4 7 4-7 4\"/>\n      <text x=\"151.5\" y=\"102\" text-anchor=\"middle\" class=\"flow-diagram-caption\">\u9010\u5c42\u677e\u89e3\u7c98\u8fde</text>\n    </svg>\n</div>"};
+      document.getElementById('science-root').innerHTML = `
+        <section class="flow-section flow-reading-intro">
+          <header class="flow-session-trend-head flow-science-metric-head">
+            ${icons[topic]}
+            <div class="flow-reading-metric-copy">
+              <div class="flow-reading-title-row">
+                <h1 class="flow-reading-metric-title">${c.title}</h1>
+                <span class="flow-therapist-tag" data-component="Forms/标签" data-figma-source="2053:5">示例</span>
+              </div>
+              <p class="flow-reading-metric-subtitle">${c.subtitle}</p>
+            </div>
+          </header>
+          ${figures[topic] || ''}
+        </section>
+        <section class="flow-section"><div class="flow-reading-card"><h2 class="flow-section-title flow-reading-heading">${c.whyTitle}</h2><div class="flow-advice">${c.why}</div></div></section>
+        <section class="flow-section"><div class="flow-reading-card"><h2 class="flow-section-title flow-reading-heading">常见表现：<span class="flow-reading-term">${c.symptom.title}：</span></h2><div class="flow-reading-symptom"><p class="flow-reading-desc">${c.symptom.copy}</p></div></div></section>
+        <section class="flow-section"><div class="flow-reading-card flow-reading-project"><h2 class="flow-section-title flow-reading-heading">对应的修复项目：<span class="flow-reading-term">${c.project.title}：</span></h2><p class="flow-reading-desc">${c.project.copy}</p><a class="flow-btn flow-btn--primary flow-reading-cta" data-component="Actions/标准按钮" data-variant="尺寸=大,层级=主" data-figma-source="943:170" href="advisor.html" data-science-cta>扫码咨询顾问</a></div></section>`;
+      document.addEventListener('DOMContentLoaded', () => { document.querySelector('[data-science-cta]').href = `advisor.html?back=${encodeURIComponent(advisorBack)}`; });
+    })();
+    </script>
+  </div>
+</main>
+</body>
+</html>

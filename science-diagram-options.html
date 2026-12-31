@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科普页图形示意 · 方案对比</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #eceef3; color: #000; font-family: "PingFang SC", system-ui, sans-serif; }
+.page { padding: 28px 24px 40px; }
+h1 { margin: 0 0 6px; text-align: center; font-size: 20px; line-height: 28px; font-weight: 500; }
+.lead { margin: 0 0 24px; text-align: center; color: #777; font-size: 13px; line-height: 20px; }
+.group { max-width: 1057px; margin: 0 auto 30px; }
+.group-title { margin: 0 0 12px; color: #333; font-size: 17px; line-height: 24px; font-weight: 500; }
+.grid { display: grid; grid-template-columns: repeat(3, 335px); gap: 26px; }
+.option h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; font-size: 15px; line-height: 22px; font-weight: 500; }
+.option h3 b { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #1e2046; color: #fff; font: 700 12px/1 "DIN Alternate", sans-serif; }
+.preview { height: 230px; background: #f7f8fa; padding: 18px 16px 16px; }
+.preview-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.preview-title { color: #333; font-size: 13px; line-height: 24px; font-weight: 500; }
+.tag { color: #1e2046; font-size: 11px; line-height: 24px; box-shadow: inset 0 0 0 .5px rgba(42,35,32,.12); padding: 0 8px; }
+.figure { margin-top: 14px; }
+.figure svg { display: block; width: 303px; height: auto; overflow: visible; }
+.note { margin: 8px 0 0; color: #777; font-size: 12px; line-height: 18px; }
+.line-brand { fill: none; stroke: #1e2046; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.line-soft { fill: none; stroke: #b7bccd; stroke-width: 1; stroke-linecap: round; stroke-linejoin: round; }
+.track-soft { fill: none; stroke: #d9dde9; stroke-width: 4; stroke-linecap: round; }
+.fill-soft { fill: #e8ebf4; }
+.fill-brand { fill: #1e2046; }
+.label { fill: #1e2046; font: 500 12px/18px "PingFang SC", sans-serif; }
+.caption { fill: #999; font: 400 11px/16px "PingFang SC", sans-serif; }
+.num { fill: #999; font: 400 11px/16px "DIN Alternate", sans-serif; }
+.diagram-a .silhouette { fill: #e9ecf4; }
+.diagram-c .segment { fill: #d9dde9; }
+.diagram-c .segment.on { fill: #1e2046; }
+.pelvis-outline { fill: rgba(30,32,70,.10); stroke: #1e2046; stroke-width: 1.4px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.balance-track { fill: none; stroke: #d9dde9; stroke-width: 2; stroke-linecap: round; }
+.balance-half { fill: rgba(30,32,70,.10); stroke: #1e2046; stroke-width: 1.4; stroke-linejoin: round; }
+.balance-pivot { fill: #1e2046; }
+.month-dot { fill: #d9dde9; }
+.month-dot.on { fill: #1e2046; }
+@media (max-width: 1100px) { .grid { grid-template-columns: 335px; } .group { width: 335px; } }
+</style>
+</head>
+<body>
+<main class="page">
+<h1>科普页图形示意 · 方案对比</h1>
+<p class="lead">每页三套方向，只比较顶部图形；文案与布局保持一致。</p>
+
+<section class="group">
+<h2 class="group-title">腹直肌分离</h2>
+<div class="grid">
+  <article class="option">
+    <h3><b>A</b>腹部定位</h3>
+    <div class="preview"><div class="preview-head"><span class="preview-title">腹直肌分离示意</span><span class="tag">示意</span></div>
+      <div class="figure diagram-a"><svg viewBox="0 0 303 112" role="img" aria-label="腹部轮廓中两侧腹直肌和中间分离宽度示意">
+        <rect class="silhouette" x="77" y="5" width="149" height="100" rx="54"/>
+        <rect class="fill-brand" x="110" y="25" width="29" height="61" rx="12"/>
+        <rect class="fill-brand" x="164" y="25" width="29" height="61" rx="12"/>
+        <path class="line-soft" d="M151.5 14v77" stroke-dasharray="2 4"/>
+        <path class="line-brand" d="M145 56h13m-7-3-3 3 3 3m7-6 3 3-3 3"/>
+        <text class="label" x="151.5" y="21" text-anchor="middle">分离宽度</text>
+      </svg></div>
+    </div><p class="note">整体直观，先看到腹部位置与两侧肌肉。</p>
+  </article>
+  <article class="option">
+    <h3><b>B</b>横截面</h3>
+    <div class="preview"><div class="preview-head"><span class="preview-title">腹直肌分离示意</span><span class="tag">示意</span></div>
+      <div class="figure"><svg viewBox="0 0 303 112" role="img" aria-label="腹壁横截面中两侧腹直肌与中间分离宽度示意">
+        <rect class="fill-soft" x="18" y="38" width="267" height="49" rx="24.5"/>
+        <rect class="fill-brand" x="69" y="49" width="71" height="27" rx="13.5"/>
+        <rect class="fill-brand" x="163" y="49" width="71" height="27" rx="13.5"/>
+        <path class="line-soft" d="M140 38v49M163 38v49"/>
+        <path class="line-brand" d="M145 62h13m-8-3-4 3 4 3m8-6 4 3-4 3"/>
+        <text class="label" x="151.5" y="24" text-anchor="middle">分离宽度</text>
+      </svg></div>
+    </div><p class="note">更偏医学视角，强调左右肌肉之间的间距。</p>
+  </article>
+  <article class="option">
+    <h3><b>C</b>2 指分界</h3>
+    <div class="preview"><div class="preview-head"><span class="preview-title">腹直肌分离示意</span><span class="tag">示意</span></div>
+      <div class="figure diagram-c"><svg viewBox="0 0 303 112" role="img" aria-label="腹直肌分离 2 指分界示意：2 指以内多可自行恢复，2 指以上需要干预">
+        <rect class="segment on" x="28" y="42" width="58" height="16" rx="8"/>
+        <rect class="segment on" x="92" y="42" width="58" height="16" rx="8"/>
+        <rect class="segment" x="153" y="42" width="58" height="16" rx="8"/>
+        <rect class="segment" x="217" y="42" width="58" height="16" rx="8"/>
+        <path class="line-brand" d="M151.5 28v44" stroke-dasharray="2 4"/>
+        <text class="label" x="151.5" y="20" text-anchor="middle">2 指</text>
+        <text class="label" x="88" y="82" text-anchor="middle">2 指以内</text>
+        <text class="label" x="214" y="82" text-anchor="middle">2 指以上</text>
+        <text class="caption" x="88" y="102" text-anchor="middle">多可自行恢复</text>
+        <text class="caption" x="214" y="102" text-anchor="middle">需要干预</text>
+      </svg></div>
+    </div><p class="note">直接对应文案里的 2 指判断线。</p>
+  </article>
+</div>
+</section>
+
+<section class="group">
+<h2 class="group-title">骨盆稳定性</h2>
+<div class="grid">
+  <article class="option">
+    <h3><b>A</b>骨盆轮廓</h3>
+    <div class="preview"><div class="preview-head"><span class="preview-title">骨盆稳定性示意</span><span class="tag">示意</span></div>
+      <div class="figure"><svg viewBox="0 0 303 126" role="img" aria-label="骨盆轮廓示意：骨盆在 3~4 个月回稳">
+        <path class="pelvis-outline" d="M12 18c-2 0-2-4-5-5S3 9 4 6c2-2 5 0 8 3 3-3 6-5 8-3 1 3 0 6-3 7s-3 5-5 5Z" transform="translate(80 9) scale(6.2)"/>
+        <text class="label" x="151.5" y="17" text-anchor="middle">3~4 个月回稳</text>
+      </svg></div>
+    </div><p class="note">最直观地告诉用户，这张图讲的是骨盆。</p>
+  </article>
+  <article class="option">
+    <h3><b>B</b>左右平衡</h3>
+    <div class="preview"><div class="preview-head"><span class="preview-title">骨盆稳定性示意</span><span class="tag">示意</span></div>
+      <div class="figure"><svg viewBox="0 0 303 112" role="img" aria-label="骨盆左右受力平衡示意：3~4 个月回稳">
+        <path class="balance-track" d="M35 58H268"/>
+        <path class="balance-half" d="M120 59c-10-20-32-28-52-19-10 5-14 17-8 26"/>
+        <path class="balance-half" d="M183 59c10-20 32-28 52-19 10 5 14 17 8 26"/>
+        <circle class="balance-pivot" cx="151.5" cy="58" r="5"/>
+        <path class="line-soft" d="M151.5 30v48" stroke-dasharray="2 4"/>
+        <text class="label" x="151.5" y="24" text-anchor="middle">3~4 个月回稳</text>
+        <text class="caption" x="151.5" y="99" text-anchor="middle">骨盆稳定性</text>
+      </svg></div>
+    </div><p class="note">更抽象，用左右平衡表达稳定。</p>
+  </article>
+  <article class="option">
+    <h3><b>C</b>回稳月历</h3>
+    <div class="preview"><div class="preview-head"><span class="preview-title">骨盆稳定性示意</span><span class="tag">示意</span></div>
+      <div class="figure"><svg viewBox="0 0 303 112" role="img" aria-label="骨盆回稳月历示意：产后 3 到 4 个月回稳">
+        <path class="track-soft" d="M30 58H273"/>
+        <rect class="fill-brand" x="159" y="52" width="114" height="12" rx="6"/>
+        <circle class="month-dot on" cx="30" cy="58" r="5"/>
+        <circle class="month-dot" cx="91" cy="58" r="5"/>
+        <circle class="month-dot" cx="151.5" cy="58" r="5"/>
+        <circle class="month-dot on" cx="212" cy="58" r="5"/>
+        <circle class="month-dot on" cx="273" cy="58" r="5"/>
+        <text class="num" x="30" y="83" text-anchor="middle">产后</text>
+        <text class="num" x="91" y="83" text-anchor="middle">1 个月</text>
+        <text class="num" x="151.5" y="83" text-anchor="middle">2 个月</text>
+        <text class="num" x="212" y="83" text-anchor="middle">3 个月</text>
+        <text class="num" x="273" y="83" text-anchor="middle">4 个月</text>
+        <text class="label" x="216" y="35" text-anchor="middle">3~4 个月回稳</text>
+      </svg></div>
+    </div><p class="note">更像恢复进度条，时间范围更明确。</p>
+  </article>
+</div>
+</section>
+</main>
+</body>
+</html>

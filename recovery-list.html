@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>产康服务记录 · 产康服务</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="flow.css?v=705819eefe01">
+  <script src="flow.js?v=88ef4e1bc87b" defer></script>
+</head>
+<body>
+<main class="artboard flow-artboard recovery-list-page" aria-label="产康服务记录">
+  <header class="flow-navigation">
+    <div class="bella-status" data-component="Platform/状态栏" aria-hidden="true">
+      <span class="bella-status-time">9:41</span>
+      <img class="bella-status-cell" src="assets/19d59dccdb5d5256.svg" alt="">
+      <img class="bella-status-wifi" src="assets/fa4513158660c688.svg" alt="">
+      <img class="bella-status-battery" src="assets/75d4be9641b6ec26.svg" alt="">
+    </div>
+    <a class="bella-back" href="recovery.html#history" aria-label="返回"><img src="assets/fb304ff1e31e4230.svg" alt=""></a>
+    <img class="bella-capsule" src="assets/617acaa5fbb1f2ed.svg" alt="">
+  </header>
+  <nav class="recovery-list-tabs" aria-label="服务记录状态">
+    <a href="recovery-list.html?status=todo" data-status="todo">待预约</a>
+    <a href="recovery-list.html?status=done" data-status="done">已完成</a>
+    <a href="recovery-list.html?status=review" data-status="review">待评价</a>
+  </nav>
+  <div class="recovery-list-panels">
+    <section class="recovery-list-panel" data-list="todo">
+      <article class="recovery-record">
+        <div class="recovery-record-main">
+          <div class="recovery-record-title">S-Bra 高定美塑</div>
+          <div class="recovery-record-effect">功效：定制胸型美化，改善胸部松弛</div>
+          <div class="recovery-record-rule" aria-hidden="true"></div>
+          <div class="recovery-record-foot">
+            <span class="recovery-record-validity">有效期：2025.12.08–2026.03.08</span>
+            <a class="recovery-record-status recovery-record-status--action" data-open-advisor-sheet href="advisor.html?back=recovery-list.html%3Fstatus%3Dtodo">去预约</a>
+          </div>
+        </div>
+      </article>
+      <article class="recovery-record">
+        <div class="recovery-record-main">
+          <div class="recovery-record-title">ROSS'lite</div>
+          <div class="recovery-record-effect">功效：唤醒肌能活力，改善身体线条</div>
+          <div class="recovery-record-rule" aria-hidden="true"></div>
+          <div class="recovery-record-foot">
+            <span class="recovery-record-validity">有效期：2025.12.09–2026.03.09</span>
+            <div class="recovery-record-status">待排期</div>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="recovery-list-panel" data-list="done">
+      <article class="recovery-record">
+        <div class="recovery-record-main">
+          <div class="recovery-record-title" style="font-size: 14px; line-height: 20px; font-weight: 500">产后体态 4D 雕塑</div>
+          <div class="recovery-record-effect">功效：多维体态雕塑，收紧腰腹线条</div>
+          <div class="recovery-record-rule" aria-hidden="true"></div>
+          <div class="recovery-record-foot">
+            <span class="recovery-record-validity">有效期：2025.11.28–2026.02.28</span>
+            <div class="recovery-record-status">已完成</div>
+          </div>
+        </div>
+      </article>
+      <article class="recovery-record">
+        <div class="recovery-record-main">
+          <div class="recovery-record-title" style="font-size: 14px; line-height: 20px; font-weight: 500">产后体态 4D 雕塑</div>
+          <div class="recovery-record-effect">功效：多维体态雕塑，收紧腰腹线条</div>
+          <div class="recovery-record-rule" aria-hidden="true"></div>
+          <div class="recovery-record-foot">
+            <span class="recovery-record-validity">有效期：2025.11.28–2026.02.28</span>
+            <div class="recovery-record-status">已完成</div>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="recovery-list-panel" data-list="review">
+      <article class="recovery-record">
+        <div class="recovery-record-main">
+          <div class="recovery-record-title">产后体态 4D 雕塑</div>
+          <div class="recovery-record-effect">功效：多维体态雕塑，收紧腰腹线条</div>
+          <div class="recovery-record-rule" aria-hidden="true"></div>
+          <div class="recovery-record-foot">
+            <span class="recovery-record-validity">有效期：2025.11.28–2026.02.28</span>
+            <a class="recovery-record-status recovery-record-status--action" href="session.html?id=4d&amp;reviewed=0&amp;back=recovery-list.html%3Fstatus%3Dreview">去评价</a>
+          </div>
+        </div>
+      </article>
+      <article class="recovery-record">
+        <div class="recovery-record-main">
+          <div class="recovery-record-title">产后体态 4D 雕塑</div>
+          <div class="recovery-record-effect">功效：多维体态雕塑，收紧腰腹线条</div>
+          <div class="recovery-record-rule" aria-hidden="true"></div>
+          <div class="recovery-record-foot">
+            <span class="recovery-record-validity">有效期：2025.11.28–2026.02.28</span>
+            <a class="recovery-record-status recovery-record-status--action" href="session.html?id=4d&amp;reviewed=0&amp;back=recovery-list.html%3Fstatus%3Dreview">去评价</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </div>
+</main>
+<script>
+(() => {
+  const keys = ['todo', 'done', 'review'];
+  const requested = new URLSearchParams(location.search).get('status');
+  const status = keys.includes(requested) ? requested : 'done';
+  document.querySelectorAll('.recovery-list-tabs a').forEach(link => {
+    const active = link.dataset.status === status;
+    link.setAttribute('aria-current', active ? 'page' : 'false');
+    if (active) link.classList.add('is-active');
+  });
+  document.querySelectorAll('.recovery-list-panel').forEach(panel => { panel.hidden = panel.dataset.list !== status; });
+})();
+</script>
+</body>
+</html>
