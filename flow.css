@@ -929,7 +929,7 @@ html, body { background-color: #000; }
   text-align: center;
 }
 .flow-body:has(.flow-consult-hero) > .flow-note { margin-inline: 44px; }
-.flow-btn--booking { width: 339px; font-size: 13px; line-height: 18px; }
+.flow-btn--booking { width: 339px; gap: 4px; font-size: 13px; line-height: 18px; }
 .flow-action-bar--report .flow-note { margin-bottom: 0; }
 .flow-home-indicator { width: 134px; height: 5px; margin: 25px auto 0; border-radius: 3.5px; background: #979797; }
 body[data-flow-state] .flow-actions--pair { width: 100%; }
