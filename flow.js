@@ -142,7 +142,7 @@
   if (artboard) {
     const panel = document.createElement('aside');
     panel.className = 'flow-profile-preview';
-    const stateOptions = Object.entries(states).map(([key, state]) =>
+    const stateOptions = Object.entries(states).reverse().map(([key, state]) =>
       `<a href="${stateHome(key)}"${key === currentState ? ' aria-current="page"' : ''}>${state.label}</a>`
     ).join('');
     const todayOptions = [['todo', '待开始'], ['done', '已完成待评价'], ['reviewed', '已完成已评价'], ['gap', '今天无安排']].map(([key, label]) =>
